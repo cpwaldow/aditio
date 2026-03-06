@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Temas baseados no plano */
+
+.theme-light {
+  @apply bg-slate-50 text-slate-900;
+}
+
+.theme-dark {
+  @apply bg-slate-950 text-slate-100;
+}
+
+.theme-bronze {
+  /* layout branco com fundo preto */
+  @apply bg-black text-white;
+}
+
