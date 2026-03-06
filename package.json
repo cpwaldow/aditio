@@ -6,13 +6,15 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "lhci": "npm run build && lhci autorun"
   },
   "dependencies": {
     "astro": "^5.17.1"
   },
   "devDependencies": {
     "@astrojs/tailwind": "^6.0.2",
+    "@lhci/cli": "^0.15.1",
     "autoprefixer": "^10.4.27",
     "postcss": "^8.5.8",
     "tailwindcss": "^3.4.19"
